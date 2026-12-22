@@ -107,7 +107,7 @@ Windows installer.
 ## 📊 GitHub at a glance
 
 <div align="center">
-  <img alt="RushByte's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rushbyte00&show_icons=true&include_all_commits=true&hide=issues&rank_icon=github&bg_color=0B1020&title_color=38BDF8&icon_color=A78BFA&text_color=C9D4F5&border_color=1F2A4A&border_radius=12" height="180" />
+  <img alt="RushByte's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rushbyte00&show_icons=true&hide=issues&rank_icon=github&bg_color=0B1020&title_color=38BDF8&icon_color=A78BFA&text_color=C9D4F5&border_color=1F2A4A&border_radius=12" height="180" />
   <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rushbyte00&layout=compact&langs_count=8&hide=html&bg_color=0B1020&title_color=38BDF8&text_color=C9D4F5&border_color=1F2A4A&border_radius=12" height="180" />
 </div>
 
