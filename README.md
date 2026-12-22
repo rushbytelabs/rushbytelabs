@@ -133,7 +133,7 @@ Windows installer.
 <p>
   <a href="https://github.com/rushbyte00"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-rushbyte00-181717?style=flat-square&logo=github&logoColor=white" /></a>
   <a href="https://github.com/rushbyte00/block-clicker/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/Latest%20release-Block%20Clicker%20v1.0.0-7c6bff?style=flat-square" /></a>
-  <a href="https://github.com/rushbyte00?tab=repositories"><img alt="All repositories" src="https://img.shields.io/badge/All%20repositories-8-38bdf8?style=flat-square" /></a>
+  <a href="https://github.com/rushbyte00?tab=repositories"><img alt="Project repositories" src="https://img.shields.io/badge/Project%20repos-8-38bdf8?style=flat-square" /></a>
 </p>
 
 <p align="center">
