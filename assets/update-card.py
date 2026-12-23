@@ -45,7 +45,7 @@ def collect(owner, token):
     login = owner.lower()
     products = [r for r in repos if not r.get("fork") and r.get("name", "").lower() != login]
 
-    releases = installers = licensed = 0
+    releases = installers = licensed = downloads = 0
     lang_bytes = {}
     for repo in products:
         full = repo["full_name"]
@@ -56,6 +56,7 @@ def collect(owner, token):
                 continue
             releases += 1
             for asset in rel.get("assets", []):
+                downloads += asset.get("download_count", 0) or 0
                 if asset.get("name", "").lower().endswith(".exe"):
                     installers += 1
         for name, size in fetch("%s/repos/%s/languages" % (API, full), token).items():
@@ -74,6 +75,7 @@ def collect(owner, token):
         "products": len(products),
         "releases": releases,
         "installers": installers,
+        "downloads": downloads,
         "licensed_pct": round(100 * licensed / max(1, len(products))),
         "langs": langs,
     }
@@ -83,11 +85,22 @@ def esc(text):
     return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
+def metric_num(n):
+    if n < 100:
+        return "%02d" % n
+    if n < 1000:
+        return str(n)
+    if n < 10000:
+        return format(n, ",")
+    return "%.1fk" % (n / 1000.0)
+
+
 def build_svg(s):
     metrics = [
-        ("%02d" % s["products"] if s["products"] < 100 else str(s["products"]), "PRODUCTS SHIPPED"),
-        ("%02d" % s["releases"] if s["releases"] < 100 else str(s["releases"]), "PUBLIC RELEASES"),
-        ("%02d" % s["installers"] if s["installers"] < 100 else str(s["installers"]), "WINDOWS BUILDS"),
+        (metric_num(s["products"]), "PRODUCTS SHIPPED"),
+        (metric_num(s["releases"]), "PUBLIC RELEASES"),
+        (metric_num(s["installers"]), "WINDOWS BUILDS"),
+        (metric_num(s["downloads"]), "RELEASE DOWNLOADS"),
         ("%d%%" % s["licensed_pct"], "OPEN-SOURCE CODE"),
     ]
     col_w = 1192 / len(metrics)
@@ -128,7 +141,7 @@ def build_svg(s):
             'font-size="11.5" font-weight="700" fill="#ffffff">%d%%</text>' % (lx + leg_w - 10, int(round(pct)))
         )
 
-    return """<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="RushByte Labs studio snapshot: %(products)d products shipped, %(releases)d public releases, %(installers)d Windows installers, %(licensed)d%% open-source code">
+    return """<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="RushByte Labs studio snapshot: %(products)d products shipped, %(releases)d public releases, %(installers)d Windows builds, %(downloads)d release downloads, %(licensed)d%% open-source code">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#0a1024"/>
@@ -158,6 +171,7 @@ def build_svg(s):
         "products": s["products"],
         "releases": s["releases"],
         "installers": s["installers"],
+        "downloads": s["downloads"],
         "licensed": s["licensed_pct"],
         "date": esc(s["date"]),
         "owner": esc(s["owner"]),
@@ -179,8 +193,8 @@ def main(argv=None):
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     with open(args.out, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(svg)
-    print("studio-card -> %s | %d products, %d releases, %d installers, %d%% open source | %s" % (
-        args.out, stats["products"], stats["releases"], stats["installers"],
+    print("studio-card -> %s | %d products, %d releases, %d installers, %d downloads, %d%% open source | %s" % (
+        args.out, stats["products"], stats["releases"], stats["installers"], stats["downloads"],
         stats["licensed_pct"], ", ".join("%s %.1f%%" % (n, p) for n, p in stats["langs"])))
     return 0
 
