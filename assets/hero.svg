@@ -1,161 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="RushByte — full-stack developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="RushByte Labs — independent software studio">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#070b1c"/>
-      <stop offset="0.55" stop-color="#0c1430"/>
-      <stop offset="1" stop-color="#1a1040"/>
+      <stop offset="0" stop-color="#050917"/>
+      <stop offset="0.55" stop-color="#0b1330"/>
+      <stop offset="1" stop-color="#181040"/>
     </linearGradient>
-    <radialGradient id="glowA" cx="0.86" cy="0.08" r="0.55">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.34"/>
+    <radialGradient id="glowA" cx="0.88" cy="0.05" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.32"/>
       <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowB" cx="0.06" cy="0.96" r="0.5">
-      <stop offset="0" stop-color="#e879f9" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#e879f9" stop-opacity="0"/>
+    <radialGradient id="glowB" cx="0.04" cy="1" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#8ea7ff" stroke-opacity="0.08" stroke-width="1"/>
+      <path d="M32 0H0V32" fill="none" stroke="#7dd3fc" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
-    <linearGradient id="border" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.7"/>
-      <stop offset="0.5" stop-color="#a78bfa" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#f472b6" stop-opacity="0.65"/>
-    </linearGradient>
-    <linearGradient id="titleFill" x1="300" y1="90" x2="1200" y2="170" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.45" stop-color="#d3efff"/>
-      <stop offset="0.75" stop-color="#86bfff"/>
-      <stop offset="1" stop-color="#ff97e0"/>
-      <animate attributeName="x1" values="280;360;280" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="1140;1220;1140" dur="7s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="badgeFill" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1e2a5a"/>
-      <stop offset="1" stop-color="#2a1b52"/>
-    </linearGradient>
-    <linearGradient id="badgeEdge" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="ring" x1="84" y1="88" x2="220" y2="224" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="0.5" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#f472b6"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
     </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="ink" x1="112" y1="120" x2="196" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="0.5" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="254" y1="100" x2="930" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#dbeafe"/>
+      <stop offset="0.82" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#b8a6ff"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="254" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.7"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="underline" x1="300" y1="0" x2="1230" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="0.55" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#f472b6" stop-opacity="0.7"/>
-    </linearGradient>
-    <filter id="titleGlow" x="-15%" y="-40%" width="130%" height="190%">
-      <feGaussianBlur stdDeviation="10" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="14"/>
-    </filter>
-    <filter id="badgeShadow" x="-40%" y="-40%" width="180%" height="190%">
-      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#060912" flood-opacity="0.7"/>
-    </filter>
-    <clipPath id="bannerClip"><rect x="2" y="2" width="1276" height="316" rx="30"/></clipPath>
-    <clipPath id="nameClip"><rect x="292" y="64" width="700" height="120"/></clipPath>
-    <g id="cubeGold">
-      <polygon points="0,-22 20,-11 0,0 -20,-11" fill="#fde68a"/>
-      <polygon points="-20,-11 0,0 0,23 -20,12" fill="#f59e0b"/>
-      <polygon points="20,-11 0,0 0,23 20,12" fill="#d97706"/>
-    </g>
-    <g id="cubeCyan">
-      <polygon points="0,-22 20,-11 0,0 -20,-11" fill="#a5f3fc"/>
-      <polygon points="-20,-11 0,0 0,23 -20,12" fill="#22d3ee"/>
-      <polygon points="20,-11 0,0 0,23 20,12" fill="#0891b2"/>
-    </g>
-    <g id="cubePink">
-      <polygon points="0,-22 20,-11 0,0 -20,-11" fill="#f9a8d4"/>
-      <polygon points="-20,-11 0,0 0,23 -20,12" fill="#ec4899"/>
-      <polygon points="20,-11 0,0 0,23 20,12" fill="#be185d"/>
-    </g>
+    <clipPath id="titleClip">
+      <text x="254" y="158" font-family="'Arial Black','Segoe UI',Arial,sans-serif" font-size="72" font-weight="900" letter-spacing="1.5">RUSHBYTE LABS</text>
+    </clipPath>
   </defs>
 
-  <g clip-path="url(#bannerClip)">
-    <rect width="1280" height="320" fill="url(#bg)"/>
-    <rect width="1280" height="320" fill="url(#grid)">
-      <animateTransform attributeName="transform" type="translate" values="0 0;32 32" dur="5s" repeatCount="indefinite"/>
+  <rect width="1280" height="320" rx="26" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="26" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="26" fill="url(#glowA)"/>
+  <rect width="1280" height="320" rx="26" fill="url(#glowB)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="25.25" fill="none" stroke="#7dd3fc" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- badge -->
+  <rect x="84" y="88" width="136" height="136" rx="36" fill="#0b1026" fill-opacity="0.72"/>
+  <rect x="84" y="88" width="136" height="136" rx="36" fill="none" stroke="url(#ring)" stroke-width="2.5"/>
+  <text x="152" y="175" text-anchor="middle" font-family="'Arial Black','Segoe UI',Arial,sans-serif" font-size="60" font-weight="900" letter-spacing="-2" fill="url(#ink)">RB</text>
+
+  <!-- title with one sheen sweep -->
+  <text x="254" y="158" font-family="'Arial Black','Segoe UI',Arial,sans-serif" font-size="72" font-weight="900" letter-spacing="1.5" fill="url(#titleGrad)">RUSHBYTE LABS</text>
+  <g clip-path="url(#titleClip)">
+    <rect x="-300" y="78" width="230" height="100" fill="url(#sheen)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;1520 0;1520 0" keyTimes="0;0.42;1" dur="6.5s" repeatCount="indefinite"/>
     </rect>
-    <rect width="1280" height="320" fill="url(#glowA)"/>
-    <rect width="1280" height="320" fill="url(#glowB)"/>
-    <circle cx="1130" cy="60" r="130" fill="#38bdf8" opacity="0.12" filter="url(#softGlow)">
-      <animate attributeName="cx" values="1130;1180;1130" dur="9s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="120" cy="290" r="130" fill="#e879f9" opacity="0.11" filter="url(#softGlow)">
-      <animate attributeName="cx" values="120;70;120" dur="11s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- floating cubes -->
-    <g transform="translate(1218 250)">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4.4s" repeatCount="indefinite"/>
-        <g transform="scale(0.5) rotate(14)">
-          <animateTransform attributeName="transform" type="rotate" values="14;28;14" dur="7.5s" repeatCount="indefinite" additive="sum"/>
-          <use href="#cubeGold"/>
-        </g>
-      </g>
-    </g>
-    <g transform="translate(1180 96)" opacity="0.9">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0 0;5 -6;0 0" dur="5.4s" repeatCount="indefinite"/>
-        <g transform="scale(0.36) rotate(-14)">
-          <animateTransform attributeName="transform" type="rotate" values="-14;0;-14" dur="8.5s" repeatCount="indefinite" additive="sum"/>
-          <use href="#cubePink"/>
-        </g>
-      </g>
-    </g>
-    <g transform="translate(282 70)">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0 0;3 -5;0 0" dur="6s" repeatCount="indefinite"/>
-        <g transform="scale(0.3) rotate(10)">
-          <animateTransform attributeName="transform" type="rotate" values="10;-4;10" dur="9s" repeatCount="indefinite" additive="sum"/>
-          <use href="#cubeCyan"/>
-        </g>
-      </g>
-    </g>
-    <g fill="#bfdbfe">
-      <rect x="1118" y="40" width="4" height="4" rx="1"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="2.8s" repeatCount="indefinite"/></rect>
-      <rect x="410" y="46" width="4" height="4" rx="1"><animate attributeName="opacity" values="0.8;0.15;0.8" dur="3.4s" repeatCount="indefinite"/></rect>
-      <rect x="70" y="58" width="4" height="4" rx="1"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4s" repeatCount="indefinite"/></rect>
-      <rect x="1230" y="170" width="3" height="3" rx="1"><animate attributeName="opacity" values="0.6;0.1;0.6" dur="3.1s" repeatCount="indefinite"/></rect>
-    </g>
   </g>
 
-  <rect x="1.5" y="1.5" width="1277" height="317" rx="30" fill="none" stroke="url(#border)" stroke-width="3"/>
+  <rect x="254" y="176" width="168" height="5" rx="2.5" fill="url(#barGrad)"/>
 
-  <!-- monogram badge -->
-  <g filter="url(#badgeShadow)">
-    <rect x="86" y="96" width="128" height="128" rx="30" fill="url(#badgeFill)" stroke="url(#badgeEdge)" stroke-width="2.5"/>
-    <rect x="86" y="96" width="128" height="128" rx="30" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.4">
-      <animate attributeName="opacity" values="0.15;0.55;0.15" dur="3.8s" repeatCount="indefinite"/>
-    </rect>
-    <text x="150" y="192" text-anchor="middle" font-family="Arial Black, 'Segoe UI Black', Arial, sans-serif" font-weight="900" font-size="66" fill="url(#titleFill)">RB</text>
-  </g>
+  <text x="254" y="211" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="800" letter-spacing="3.3" fill="#9fd6ff">INDEPENDENT SOFTWARE STUDIO  ·  COMPLETE PRODUCTS, END TO END</text>
 
-  <!-- name -->
-  <g clip-path="url(#nameClip)">
-    <text x="292" y="176" font-family="Arial Black, 'Segoe UI Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="88" letter-spacing="2" fill="#60a5fa" opacity="0.45" filter="url(#titleGlow)">RUSHBYTE</text>
-    <text x="292" y="176" font-family="Arial Black, 'Segoe UI Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="88" letter-spacing="2" fill="url(#titleFill)">RUSHBYTE</text>
-  </g>
-  <g clip-path="url(#nameClip)">
-    <g transform="skewX(-20)">
-      <rect x="-340" y="70" width="96" height="110" fill="url(#shine)" opacity="0.45">
-        <animate attributeName="x" values="-420;1560;-420" keyTimes="0;0.45;1" dur="6.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.3 0 0.4 1;0 0 1 1"/>
-      </rect>
-    </g>
-  </g>
+  <text x="254" y="281" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.6" fill="#7f93c4">DESKTOP APPS  ·  GAMES  ·  LOCAL-FIRST TOOLS</text>
+  <text x="1206" y="281" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="2.4" fill="#93a6d4">TYPESCRIPT · REACT · ELECTRON · PYTHON</text>
 
-  <line x1="292" y1="204" x2="1206" y2="204" stroke="url(#underline)" stroke-width="2" stroke-linecap="round">
-    <animate attributeName="opacity" values="0.6;1;0.6" dur="4.5s" repeatCount="indefinite"/>
-  </line>
-
-  <text x="294" y="240" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="4.2" fill="#9fd6ff">FULL-STACK DEVELOPER  ·  DESKTOP APPS  ·  GAMES  ·  AI</text>
-  <text x="1206" y="282" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2.4" fill="#93a6d4">TYPESCRIPT · REACT · ELECTRON · PYTHON</text>
-  <text x="294" y="282" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="2.6" fill="#7f93c4">WINDOWS x64  ·  WEB  ·  OPEN SOURCE</text>
+  <!-- floating geometry -->
+  <rect x="1078" y="50" width="54" height="54" rx="15" fill="none" stroke="url(#ring)" stroke-width="2.5" opacity="0.95">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="5.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1150" y="74" width="36" height="36" rx="10" fill="url(#ring)" opacity="0.92">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 7;0 0" dur="4.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1122" y="138" width="24" height="24" rx="7" fill="none" stroke="#7dd3fc" stroke-width="2" opacity="0.75">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="1232" cy="140" r="3.5" fill="#7dd3fc" opacity="0.85"/>
+  <circle cx="1050" cy="150" r="2.5" fill="#c4b5fd" opacity="0.7"/>
 </svg>
