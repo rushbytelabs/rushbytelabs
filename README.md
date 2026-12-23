@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg" />
@@ -33,7 +33,7 @@ Eight released products. Every one is open source, documented with screenshots a
       <br /><br />
       <a href="https://github.com/rushbytelabs/block-clicker"><strong>Block Clicker</strong></a><br />
       <sub>Idle block-mining simulator for Windows and the web — bulk rebirths, 40 pets, 14 worlds and Ascension.</sub><br /><br />
-      <sub><strong>React · TypeScript · Tailwind CSS · Electron</strong></sub><br /><br />
+      <sub><strong>React · TypeScript · Electron</strong></sub><br /><br />
       <sub><a href="https://github.com/rushbytelabs/block-clicker/releases/latest">Download v1.0.0 for Windows</a></sub>
     </td>
     <td width="33.33%" valign="top">
@@ -63,11 +63,11 @@ Eight released products. Every one is open source, documented with screenshots a
 
 | Product | Description | Stack | Release |
 | --- | --- | --- | --- |
-| **[Neo Tokyo 2099](https://github.com/rushbytelabs/neo-tokyo-2099)** | A neon cyberpunk city to explore in 3D — offline in the browser or as a Windows desktop app | Three.js · React · TypeScript · Electron | [v1.0.0](https://github.com/rushbytelabs/neo-tokyo-2099/releases/latest) |
-| **[AnyGrab Pro](https://github.com/rushbytelabs/anygrab-pro)** | Local-first video downloader for Windows with a bundled yt-dlp and FFmpeg engine | React · TypeScript · Tailwind CSS · Electron | [v1.0.0](https://github.com/rushbytelabs/anygrab-pro/releases/latest) |
-| **[SuperCalc Ultra](https://github.com/rushbytelabs/advanced-tauri-react-calculator)** | Engineering calculator with 64-digit precision, five calculation modes, graphing, unit conversion and a matrix solver | React · TypeScript · Electron · mathjs | [v1.0.0](https://github.com/rushbytelabs/advanced-tauri-react-calculator/releases/latest) |
-| **[Ridge Rush](https://github.com/rushbytelabs/ridge-rush)** | Physics-driven hill-climb racer drawn on a native Canvas 2D renderer | React · TypeScript · Canvas 2D · Electron | [v1.0.0](https://github.com/rushbytelabs/ridge-rush/releases/latest) |
-| **[Get Away (Bhabhi)](https://github.com/rushbytelabs/get-away-bhabhi)** | The classic Indian shedding card game for three to eight players with card-counting bots | React · TypeScript · Tailwind CSS · Electron | [v1.0.0](https://github.com/rushbytelabs/get-away-bhabhi/releases/latest) |
+| **[Neo Tokyo 2099](https://github.com/rushbytelabs/neo-tokyo-2099)** | A neon cyberpunk city to explore in 3D — offline in the browser or as a Windows desktop app | Three.js · React · Electron | [v1.0.0](https://github.com/rushbytelabs/neo-tokyo-2099/releases/latest) |
+| **[AnyGrab Pro](https://github.com/rushbytelabs/anygrab-pro)** | Local-first video downloader for Windows with a bundled yt-dlp and FFmpeg engine | React · TypeScript · Electron | [v1.0.0](https://github.com/rushbytelabs/anygrab-pro/releases/latest) |
+| **[SuperCalc Ultra](https://github.com/rushbytelabs/advanced-tauri-react-calculator)** | Engineering calculator with 64-digit precision, five calculation modes, graphing, unit conversion and a matrix solver | React · TypeScript · mathjs | [v1.0.0](https://github.com/rushbytelabs/advanced-tauri-react-calculator/releases/latest) |
+| **[Ridge Rush](https://github.com/rushbytelabs/ridge-rush)** | Physics-driven hill-climb racer drawn on a native Canvas 2D renderer | TypeScript · Canvas 2D · Electron | [v1.0.0](https://github.com/rushbytelabs/ridge-rush/releases/latest) |
+| **[Get Away (Bhabhi)](https://github.com/rushbytelabs/get-away-bhabhi)** | The classic Indian shedding card game for three to eight players with card-counting bots | React · TypeScript · Electron | [v1.0.0](https://github.com/rushbytelabs/get-away-bhabhi/releases/latest) |
 
 ---
 
@@ -86,7 +86,7 @@ Eight released products. Every one is open source, documented with screenshots a
 ## Studio snapshot
 
 <a href="https://github.com/rushbytelabs?tab=repositories">
-  <img src="assets/studio-card.svg" alt="RushByte Labs studio snapshot — products shipped, public releases, Windows installers and language share" width="100%" />
+  <img src="assets/studio-card.svg" alt="RushByte Labs studio snapshot — products shipped, public releases, Windows builds and language share" width="100%" />
 </a>
 
 <p>

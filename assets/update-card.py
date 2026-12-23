@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """Refresh assets/studio-card.svg from the public GitHub API (stdlib only).
 
     python assets/update-card.py [--out PATH] [--owner LOGIN]
@@ -87,7 +87,7 @@ def build_svg(s):
     metrics = [
         ("%02d" % s["products"] if s["products"] < 100 else str(s["products"]), "PRODUCTS SHIPPED"),
         ("%02d" % s["releases"] if s["releases"] < 100 else str(s["releases"]), "PUBLIC RELEASES"),
-        ("%02d" % s["installers"] if s["installers"] < 100 else str(s["installers"]), "WINDOWS INSTALLERS"),
+        ("%02d" % s["installers"] if s["installers"] < 100 else str(s["installers"]), "WINDOWS BUILDS"),
         ("%d%%" % s["licensed_pct"], "OPEN-SOURCE CODE"),
     ]
     col_w = 1192 / len(metrics)

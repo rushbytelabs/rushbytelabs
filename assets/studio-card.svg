@@ -23,7 +23,7 @@
   <text x="342.0" y="152" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#8fa3c8">PUBLIC RELEASES</text>
   <rect x="626.0" y="90" width="1" height="62" fill="#ffffff" fill-opacity="0.09"/>
   <text x="640.0" y="126" font-family="'Arial Black','Segoe UI',Arial,sans-serif" font-size="46" font-weight="900" letter-spacing="-0.5" fill="url(#numGrad)">08</text>
-  <text x="640.0" y="152" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#8fa3c8">WINDOWS INSTALLERS</text>
+  <text x="640.0" y="152" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#8fa3c8">WINDOWS BUILDS</text>
   <rect x="924.0" y="90" width="1" height="62" fill="#ffffff" fill-opacity="0.09"/>
   <text x="938.0" y="126" font-family="'Arial Black','Segoe UI',Arial,sans-serif" font-size="46" font-weight="900" letter-spacing="-0.5" fill="url(#numGrad)">100%</text>
   <text x="938.0" y="152" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#8fa3c8">OPEN-SOURCE CODE</text>
