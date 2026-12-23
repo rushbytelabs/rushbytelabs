@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="RushByte Labs — independent software studio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#F6F8FC"/>
+      <stop offset="1" stop-color="#EEF2FB"/>
+    </linearGradient>
+    <radialGradient id="haloA" cx="0.08" cy="0" r="0.6">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloB" cx="1" cy="1" r="0.55">
+      <stop offset="0" stop-color="#4F46E5" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#0F172A" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="tileStroke" x1="64" y1="92" x2="180" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0284C7"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="mono" x1="90" y1="118" x2="158" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#3730A3"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="212" y1="100" x2="700" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1280" height="300" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="300" fill="url(#bg)"/>
+    <rect width="1280" height="300" fill="url(#grid)"/>
+    <rect width="1280" height="300" fill="url(#haloA)"/>
+    <rect width="1280" height="300" fill="url(#haloB)"/>
+
+    <!-- orbit motif -->
+    <g fill="none" stroke="#1E3A8A">
+      <circle cx="1140" cy="150" r="52" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="1140" cy="150" r="92" stroke-opacity="0.10" stroke-width="1"/>
+      <circle cx="1140" cy="150" r="132" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="1140" cy="150" r="176" stroke-opacity="0.04" stroke-width="1"/>
+    </g>
+    <circle cx="1140" cy="150" r="3" fill="#0284C7" fill-opacity="0.8"/>
+    <circle cx="1232" cy="150" r="3.5" fill="#4F46E5" fill-opacity="0.75"/>
+    <circle cx="1140" cy="58" r="2.5" fill="#0284C7" fill-opacity="0.5"/>
+
+    <!-- monogram tile -->
+    <rect x="64" y="92" width="116" height="116" rx="28" fill="#FFFFFF"/>
+    <rect x="64" y="92" width="116" height="116" rx="28" fill="none" stroke="url(#tileStroke)" stroke-width="1.5" stroke-opacity="0.85"/>
+    <text x="122" y="168" text-anchor="middle" font-family="'Arial Black','Segoe UI',Arial,sans-serif" font-size="50" font-weight="900" letter-spacing="-1.5" fill="url(#mono)">RB</text>
+
+    <!-- eyebrow -->
+    <text x="212" y="84" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3.6" fill="#0369A1">INDEPENDENT SOFTWARE STUDIO</text>
+
+    <!-- title -->
+    <text x="212" y="144" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-1.4" fill="url(#titleGrad)">RushByte Labs</text>
+
+    <!-- description -->
+    <text x="212" y="179" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="500" fill="#475569">Desktop applications, games and local-first tools — designed, engineered and shipped end to end.</text>
+
+    <!-- meta -->
+    <rect x="212" y="199" width="400" height="1" fill="#0F172A" fill-opacity="0.09"/>
+    <text x="212" y="223" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.6" fill="#64748B">WINDOWS X64 · TYPESCRIPT · PYTHON · OPEN SOURCE</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1278.5" height="298.5" rx="19.25" fill="none" stroke="#0F172A" stroke-opacity="0.14" stroke-width="1.5"/>
+</svg>

@@ -17,8 +17,8 @@ import urllib.request
 API = "https://api.github.com"
 LANG_COLORS = {
     "TypeScript": "#3b82f6",
-    "CSS": "#a78bfa",
-    "JavaScript": "#facc15",
+    "CSS": "#8b5cf6",
+    "JavaScript": "#eab308",
     "Python": "#22d3ee",
     "HTML": "#f472b6",
 }
@@ -45,7 +45,7 @@ def collect(owner, token):
     login = owner.lower()
     products = [r for r in repos if not r.get("fork") and r.get("name", "").lower() != login]
 
-    releases = installers = downloads = licensed = 0
+    releases = installers = licensed = 0
     lang_bytes = {}
     for repo in products:
         full = repo["full_name"]
@@ -56,7 +56,6 @@ def collect(owner, token):
                 continue
             releases += 1
             for asset in rel.get("assets", []):
-                downloads += asset.get("download_count", 0)
                 if asset.get("name", "").lower().endswith(".exe"):
                     installers += 1
         for name, size in fetch("%s/repos/%s/languages" % (API, full), token).items():
@@ -75,7 +74,6 @@ def collect(owner, token):
         "products": len(products),
         "releases": releases,
         "installers": installers,
-        "downloads": downloads,
         "licensed_pct": round(100 * licensed / max(1, len(products))),
         "langs": langs,
     }
@@ -90,8 +88,7 @@ def build_svg(s):
         ("%02d" % s["products"] if s["products"] < 100 else str(s["products"]), "PRODUCTS SHIPPED"),
         ("%02d" % s["releases"] if s["releases"] < 100 else str(s["releases"]), "PUBLIC RELEASES"),
         ("%02d" % s["installers"] if s["installers"] < 100 else str(s["installers"]), "WINDOWS INSTALLERS"),
-        ("%02d" % s["downloads"] if s["downloads"] < 100 else str(s["downloads"]), "RELEASE DOWNLOADS"),
-        ("%d%%" % s["licensed_pct"], "OPEN SOURCE"),
+        ("%d%%" % s["licensed_pct"], "OPEN-SOURCE CODE"),
     ]
     col_w = 1192 / len(metrics)
     metric_parts = []
@@ -99,15 +96,15 @@ def build_svg(s):
         x = 44 + i * col_w
         if i:
             metric_parts.append(
-                '<rect x="%.1f" y="98" width="1" height="66" fill="#ffffff" fill-opacity="0.08"/>' % (x - 16)
+                '<rect x="%.1f" y="90" width="1" height="62" fill="#ffffff" fill-opacity="0.09"/>' % (x - 14)
             )
         metric_parts.append(
-            '<text x="%.1f" y="134" font-family="\'Arial Black\',\'Segoe UI\',Arial,sans-serif" font-size="44" '
+            '<text x="%.1f" y="126" font-family="\'Arial Black\',\'Segoe UI\',Arial,sans-serif" font-size="46" '
             'font-weight="900" letter-spacing="-0.5" fill="url(#numGrad)">%s</text>' % (x, esc(value))
         )
         metric_parts.append(
-            '<text x="%.1f" y="162" font-family="\'Segoe UI\',\'Helvetica Neue\',Arial,sans-serif" font-size="10.5" '
-            'font-weight="800" letter-spacing="2.2" fill="#8fa3c8">%s</text>' % (x, esc(label))
+            '<text x="%.1f" y="152" font-family="\'Segoe UI\',\'Helvetica Neue\',Arial,sans-serif" font-size="10.5" '
+            'font-weight="700" letter-spacing="2.4" fill="#8fa3c8">%s</text>' % (x, esc(label))
         )
 
     gap = 3
@@ -118,51 +115,50 @@ def build_svg(s):
     leg_w = 1192 / len(s["langs"])
     for i, ((name, pct), width) in enumerate(zip(s["langs"], widths)):
         color = LANG_COLORS.get(name, OTHER_COLOR)
-        bar.append('<rect x="%.1f" y="228" width="%d" height="10" rx="5" fill="%s"/>' % (cursor, width, color))
+        bar.append('<rect x="%.1f" y="208" width="%d" height="9" rx="4.5" fill="%s"/>' % (cursor, width, color))
         cursor += width + gap
         lx = 44 + i * leg_w
-        legend.append('<circle cx="%.1f" cy="262" r="4.5" fill="%s"/>' % (lx + 5, color))
+        legend.append('<circle cx="%.1f" cy="243" r="4.5" fill="%s"/>' % (lx + 5, color))
         legend.append(
-            '<text x="%.1f" y="266" font-family="\'Segoe UI\',\'Helvetica Neue\',Arial,sans-serif" font-size="11.5" '
-            'font-weight="700" fill="#c9d4f5">%s</text>' % (lx + 17, esc(name))
+            '<text x="%.1f" y="247" font-family="\'Segoe UI\',\'Helvetica Neue\',Arial,sans-serif" font-size="11.5" '
+            'font-weight="600" fill="#c9d4f5">%s</text>' % (lx + 17, esc(name))
         )
         legend.append(
-            '<text x="%.1f" y="266" text-anchor="end" font-family="\'Segoe UI\',\'Helvetica Neue\',Arial,sans-serif" '
-            'font-size="11.5" font-weight="800" fill="#ffffff">%d%%</text>' % (lx + leg_w - 12, int(round(pct)))
+            '<text x="%.1f" y="247" text-anchor="end" font-family="\'Segoe UI\',\'Helvetica Neue\',Arial,sans-serif" '
+            'font-size="11.5" font-weight="700" fill="#ffffff">%d%%</text>' % (lx + leg_w - 10, int(round(pct)))
         )
 
-    return """<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="RushByte Labs studio snapshot: %(products)d products, %(releases)d releases, %(installers)d Windows installers, %(downloads)d release downloads">
+    return """<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="RushByte Labs studio snapshot: %(products)d products shipped, %(releases)d public releases, %(installers)d Windows installers, %(licensed)d%% open-source code">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="340" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#0a1024"/>
       <stop offset="0.55" stop-color="#0d1633"/>
       <stop offset="1" stop-color="#141033"/>
     </linearGradient>
-    <linearGradient id="numGrad" x1="44" y1="96" x2="760" y2="140" gradientUnits="userSpaceOnUse">
+    <linearGradient id="numGrad" x1="44" y1="88" x2="780" y2="132" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff"/>
       <stop offset="0.55" stop-color="#c7e8ff"/>
       <stop offset="1" stop-color="#8ad4ff"/>
     </linearGradient>
   </defs>
-  <rect width="1280" height="340" rx="26" fill="url(#bg)"/>
-  <rect x="0.75" y="0.75" width="1278.5" height="338.5" rx="25.25" fill="none" stroke="#7dd3fc" stroke-opacity="0.18" stroke-width="1.5"/>
-  <circle cx="50" cy="46" r="4" fill="#7fe7e0">
-    <animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="63" y="50" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700" letter-spacing="3" fill="#7fe7e0">STUDIO SNAPSHOT</text>
-  <text x="1236" y="50" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="10.5" font-weight="600" letter-spacing="2" fill="#6e7fa6">AUTO-UPDATED · %(date)s</text>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="23.25" fill="none" stroke="#7dd3fc" stroke-opacity="0.18" stroke-width="1.5"/>
+  <circle cx="50" cy="43" r="4" fill="#7fe7e0"/>
+  <text x="63" y="47" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700" letter-spacing="3" fill="#7fe7e0">STUDIO SNAPSHOT</text>
+  <text x="1236" y="47" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="10.5" font-weight="600" letter-spacing="2" fill="#6e7fa6">UPDATED AUTOMATICALLY · %(date)s</text>
   %(metrics)s
+  <rect x="44" y="176" width="1192" height="1" fill="#ffffff" fill-opacity="0.08"/>
   %(bar)s
   %(legend)s
-  <rect x="44" y="288" width="1192" height="1" fill="#ffffff" fill-opacity="0.07"/>
-  <text x="44" y="313" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#7fe7e0">github.com/%(owner)s</text>
-  <text x="1236" y="313" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="600" fill="#6e7fa6">Language share = bytes of code across public repositories</text>
+  <rect x="44" y="272" width="1192" height="1" fill="#ffffff" fill-opacity="0.08"/>
+  <text x="44" y="298" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#7fe7e0">github.com/%(owner)s</text>
+  <text x="1236" y="298" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="500" fill="#6e7fa6">Language share: bytes of code across public repositories</text>
 </svg>
 """ % {
         "products": s["products"],
         "releases": s["releases"],
         "installers": s["installers"],
-        "downloads": s["downloads"],
+        "licensed": s["licensed_pct"],
         "date": esc(s["date"]),
         "owner": esc(s["owner"]),
         "metrics": "\n  ".join(metric_parts),
@@ -183,8 +179,8 @@ def main(argv=None):
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     with open(args.out, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(svg)
-    print("studio-card -> %s | %d products, %d releases, %d installers, %d downloads, %d%% open source | %s" % (
-        args.out, stats["products"], stats["releases"], stats["installers"], stats["downloads"],
+    print("studio-card -> %s | %d products, %d releases, %d installers, %d%% open source | %s" % (
+        args.out, stats["products"], stats["releases"], stats["installers"],
         stats["licensed_pct"], ", ".join("%s %.1f%%" % (n, p) for n, p in stats["langs"])))
     return 0
 
