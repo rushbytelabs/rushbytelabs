@@ -228,7 +228,7 @@ Every product is a finished, versioned release — open source, documented with 
 
 <table>
   <tr>
-    <th align="left" width="170">Layer</th>
+    <th align="left" width="26%">Layer</th>
     <th align="left">Technology</th>
   </tr>
   <tr><td><strong>Languages</strong></td><td>TypeScript, JavaScript, Python, HTML, CSS</td></tr>
@@ -309,20 +309,20 @@ Every repository is MIT-licensed and documented. Five products ship the full com
 
 <table>
   <tr>
-    <th align="left" width="29%">Product</th>
-    <th align="left" width="11%">Version</th>
-    <th align="left" width="16%">Published</th>
-    <th align="left" width="29%">Windows build</th>
-    <th align="left" width="15%">Size</th>
+    <th align="left" width="30%">Product</th>
+    <th align="left" width="12%">Version</th>
+    <th align="left" width="17%">Published</th>
+    <th align="left" width="25%">Windows build</th>
+    <th align="left" width="16%">Size</th>
   </tr>
-  <tr><td><a href="https://github.com/rushbytelabs/block-clicker/releases/latest">Block Clicker</a></td><td>v1.0.0</td><td>2026-12-22</td><td>Inno Setup installer</td><td>78.0 MB</td></tr>
-  <tr><td><a href="https://github.com/rushbytelabs/aether-launcher/releases/latest">Aether Launcher</a></td><td>v1.0.0</td><td>2026-12-21</td><td>Inno Setup installer</td><td>53.5 MB</td></tr>
-  <tr><td><a href="https://github.com/rushbytelabs/neo-tokyo-2099/releases/latest">Neo Tokyo 2099</a></td><td>v1.0.0</td><td>2026-12-21</td><td>Inno Setup installer + SHA-256</td><td>112.2 MB</td></tr>
-  <tr><td><a href="https://github.com/rushbytelabs/advanced-tauri-react-calculator/releases/latest">SuperCalc Ultra</a></td><td>v1.0.0</td><td>2026-12-20</td><td>Inno Setup installer</td><td>107.2 MB</td></tr>
-  <tr><td><a href="https://github.com/rushbytelabs/ridge-rush/releases/latest">Ridge Rush</a></td><td>v1.0.0</td><td>2026-12-20</td><td>Portable executable</td><td>90.1 MB</td></tr>
-  <tr><td><a href="https://github.com/rushbytelabs/get-away-bhabhi/releases/latest">Get Away (Bhabhi)</a></td><td>v1.0.0</td><td>2026-12-19</td><td>Inno Setup installer</td><td>106.9 MB</td></tr>
-  <tr><td><a href="https://github.com/rushbytelabs/coast-rush/releases/latest">Coast Rush</a></td><td>v1.0.0</td><td>2026-12-19</td><td>Inno Setup installer</td><td>111.9 MB</td></tr>
-  <tr><td><a href="https://github.com/rushbytelabs/anygrab-pro/releases/latest">AnyGrab Pro</a></td><td>v1.0.0</td><td>2026-12-18</td><td>Inno Setup installer</td><td>172.0 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/block-clicker/releases/latest">Block Clicker</a></td><td>v1.0.0</td><td>2026‑12‑22</td><td>Inno Setup installer</td><td>78.0 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/aether-launcher/releases/latest">Aether Launcher</a></td><td>v1.0.0</td><td>2026‑12‑21</td><td>Inno Setup installer</td><td>53.5 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/neo-tokyo-2099/releases/latest">Neo Tokyo 2099</a></td><td>v1.0.0</td><td>2026‑12‑21</td><td>Inno Setup installer + SHA-256</td><td>112.2 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/advanced-tauri-react-calculator/releases/latest">SuperCalc Ultra</a></td><td>v1.0.0</td><td>2026‑12‑20</td><td>Inno Setup installer</td><td>107.2 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/ridge-rush/releases/latest">Ridge Rush</a></td><td>v1.0.0</td><td>2026‑12‑20</td><td>Portable executable</td><td>90.1 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/get-away-bhabhi/releases/latest">Get Away (Bhabhi)</a></td><td>v1.0.0</td><td>2026‑12‑19</td><td>Inno Setup installer</td><td>106.9 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/coast-rush/releases/latest">Coast Rush</a></td><td>v1.0.0</td><td>2026‑12‑19</td><td>Inno Setup installer</td><td>111.9 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/anygrab-pro/releases/latest">AnyGrab Pro</a></td><td>v1.0.0</td><td>2026‑12‑18</td><td>Inno Setup installer</td><td>172.0 MB</td></tr>
 </table>
 
 <p>
