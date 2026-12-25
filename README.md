@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg" />
@@ -6,13 +6,8 @@
   </picture>
 
   <p>
-    <strong>Independent software studio building complete desktop applications, games and local-first tools for Windows.</strong><br />
-    Product design, interface, application architecture, packaging and release — handled end to end under one roof.
-  </p>
-
-  <p>
     <img alt="Products: 8" src="https://img.shields.io/badge/products-8-0EA5E9?style=flat-square" />
-    <img alt="Releases: 8 × v1.0.0" src="https://img.shields.io/badge/releases-8%20%C3%97%20v1.0.0-6366F1?style=flat-square" />
+    <img alt="Releases: 8 x v1.0.0" src="https://img.shields.io/badge/releases-8%20%C3%97%20v1.0.0-6366F1?style=flat-square" />
     <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square" /></a>
     <img alt="Platform: Windows x64 and web" src="https://img.shields.io/badge/platform-Windows%20x64%20%2B%20web-64748B?style=flat-square" />
     <a href="https://www.youtube.com/@RushByteLabs"><img alt="YouTube: @RushByteLabs" src="https://img.shields.io/badge/YouTube-@RushByteLabs-FF0033?style=flat-square&logo=youtube&logoColor=white" /></a>
@@ -40,7 +35,9 @@ https://github.com/user-attachments/assets/38ac077f-b531-4907-ad0b-852b86715c4a
 
 **RushByte Labs** is an independent software studio. We design, engineer, package and release finished software products — the kind that ship with a real Windows installer, offline-capable data, documentation, release notes and a public repository, not just a demo.
 
-Everything here is built around one idea: the last 10% of a product is what people actually experience. So every release ships as a real Windows build — an installer wizard or a portable executable — with persistent local data, polished input handling and a README someone can follow from download to first launch.
+Everything here is built around one idea: **the last 10% of a product is what people actually experience.** So every release ships as a real Windows build — an installer wizard or a portable executable — with persistent local data, polished input handling and a README someone can follow from download to first launch.
+
+> **Design · Engineer · Release.** One studio, one roof — from first pixel to shipped product.
 
 | | |
 | --- | --- |
@@ -55,85 +52,101 @@ Everything here is built around one idea: the last 10% of a product is what peop
 
 ## Products
 
-Every product is a finished, versioned release — open source, documented with screenshots, and available as a Windows x64 build. Screenshots link to the source; release links go straight to downloads.
+Every product is a finished, versioned release — open source, documented with screenshots, and available as a Windows x64 build. Click a screenshot to open the source; **Download v1.0.0** goes straight to the release.
 
 <table>
   <tr>
-    <td width="200" valign="top"><a href="https://github.com/rushbytelabs/block-clicker"><img src="assets/projects/block-clicker.png" alt="Block Clicker — Mining Deck dashboard" width="200" /></a></td>
-    <td valign="top">
-      <a href="https://github.com/rushbytelabs/block-clicker"><strong>Block Clicker</strong></a> <sub>v1.0.0</sub><br />
-      <sub>Idle block-mining game for desktop and web — bulk rebirths, 40 pets across 6 rarities, 14 worlds, boosts, Ascension, offline earnings and crash-safe local saves.</sub><br /><br />
-      <sub><strong>React 19 · TypeScript · Tailwind CSS 4 · Electron · Inno Setup</strong></sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rushbytelabs/coast-rush"><img src="assets/projects/coast-rush.webp" alt="Coast Rush — Pacific Highway menu" width="100%" /></a>
+      <div align="center">
+        <img src="assets/chips/coast-rush.svg" alt="Arcade racer" height="24" /><br /><br />
+        <a href="https://github.com/rushbytelabs/coast-rush"><strong>Coast Rush</strong></a> <sub>v1.0.0</sub><br />
+        <sub>2.4 km Pacific Highway arcade racer — Solo time trial, split-screen Duel and overhead Classic modes; 120 Hz driving model, Three.js bloom and fully synthesised Web Audio sound.</sub><br /><br />
+        <sub><strong>TypeScript · Three.js · Web Audio · Electron</strong></sub><br />
+        <sub><a href="https://github.com/rushbytelabs/coast-rush">Source</a> &nbsp;·&nbsp; <a href="https://github.com/rushbytelabs/coast-rush/releases/latest"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp; 111.9 MB</sub>
+      </div>
     </td>
-    <td width="150" valign="top"><sub><a href="https://github.com/rushbytelabs/block-clicker/releases/latest"><strong>Download v1.0.0</strong></a><br />78.0 MB · Windows x64<br />Inno Setup installer</sub></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rushbytelabs/neo-tokyo-2099"><img src="assets/projects/neo-tokyo-2099.webp" alt="Neo Tokyo 2099 — title screen" width="100%" /></a>
+      <div align="center">
+        <img src="assets/chips/neo-tokyo-2099.svg" alt="3D city exploration" height="24" /><br /><br />
+        <a href="https://github.com/rushbytelabs/neo-tokyo-2099"><strong>Neo Tokyo 2099</strong></a> <sub>v1.0.0</sub><br />
+        <sub>Neon cyberpunk city to explore in 3D — six districts, animated traffic, rain and wet-street reflections, weather and time presets, city-map transit, desktop and touch controls; plays offline.</sub><br /><br />
+        <sub><strong>Three.js · React 19 · TypeScript · Electron</strong></sub><br />
+        <sub><a href="https://github.com/rushbytelabs/neo-tokyo-2099">Source</a> &nbsp;·&nbsp; <a href="https://github.com/rushbytelabs/neo-tokyo-2099/releases/latest"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp; 112.2 MB</sub>
+      </div>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/rushbytelabs/aether-launcher"><img src="assets/projects/aether-launcher.png" alt="Aether Launcher — Home dashboard" width="200" /></a></td>
-    <td valign="top">
-      <a href="https://github.com/rushbytelabs/aether-launcher"><strong>Aether Launcher</strong></a> <sub>v1.0.0</sub><br />
-      <sub>Glassmorphism Minecraft launcher — offline accounts, one-click Fabric, Modrinth browser, per-version Java with bundled Temurin JRE 25, ZIP world backups, system optimizer and three themes.</sub><br /><br />
-      <sub><strong>Python · pywebview · JavaScript · Inno Setup</strong></sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rushbytelabs/block-clicker"><img src="assets/projects/block-clicker.webp" alt="Block Clicker — Mining Deck dashboard" width="100%" /></a>
+      <div align="center">
+        <img src="assets/chips/block-clicker.svg" alt="Idle game" height="24" /><br /><br />
+        <a href="https://github.com/rushbytelabs/block-clicker"><strong>Block Clicker</strong></a> <sub>v1.0.0</sub><br />
+        <sub>Idle block-mining game for desktop and web — bulk rebirths, 40 pets across 6 rarities, 14 worlds, boosts, Ascension, offline earnings and crash-safe local saves.</sub><br /><br />
+        <sub><strong>React 19 · TypeScript · Tailwind CSS 4 · Electron</strong></sub><br />
+        <sub><a href="https://github.com/rushbytelabs/block-clicker">Source</a> &nbsp;·&nbsp; <a href="https://github.com/rushbytelabs/block-clicker/releases/latest"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp; 78.0 MB</sub>
+      </div>
     </td>
-    <td valign="top"><sub><a href="https://github.com/rushbytelabs/aether-launcher/releases/latest"><strong>Download v1.0.0</strong></a><br />53.5 MB · Windows x64<br />Inno Setup installer</sub></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rushbytelabs/ridge-rush"><img src="assets/projects/ridge-rush.webp" alt="Ridge Rush — gameplay" width="100%" /></a>
+      <div align="center">
+        <img src="assets/chips/ridge-rush.svg" alt="Hill-climb racer" height="24" /><br /><br />
+        <a href="https://github.com/rushbytelabs/ridge-rush"><strong>Ridge Rush</strong></a> <sub>v1.0.0</sub><br />
+        <sub>Physics-driven hill-climb racer on a native Canvas 2D renderer — procedural mountains, fuel economy, coin pickups, personal bests, synthesised audio, keyboard and touch pedals.</sub><br /><br />
+        <sub><strong>React 19 · TypeScript · Canvas 2D · Web Audio · Electron</strong></sub><br />
+        <sub><a href="https://github.com/rushbytelabs/ridge-rush">Source</a> &nbsp;·&nbsp; <a href="https://github.com/rushbytelabs/ridge-rush/releases/latest"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp; 90.1 MB</sub>
+      </div>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/rushbytelabs/coast-rush"><img src="assets/projects/coast-rush.png" alt="Coast Rush — Pacific Highway menu" width="200" /></a></td>
-    <td valign="top">
-      <a href="https://github.com/rushbytelabs/coast-rush"><strong>Coast Rush</strong></a> <sub>v1.0.0</sub><br />
-      <sub>2.4 km Pacific Highway arcade racer — Solo time trial, split-screen Duel and overhead Classic modes; 120 Hz driving model, Three.js bloom and fully synthesised Web Audio sound.</sub><br /><br />
-      <sub><strong>TypeScript · Three.js · Web Audio · Electron · Inno Setup</strong></sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rushbytelabs/advanced-tauri-react-calculator"><img src="assets/projects/supercalc-ultra.webp" alt="SuperCalc Ultra — Scientific mode" width="100%" /></a>
+      <div align="center">
+        <img src="assets/chips/supercalc-ultra.svg" alt="Engineering calculator" height="24" /><br /><br />
+        <a href="https://github.com/rushbytelabs/advanced-tauri-react-calculator"><strong>SuperCalc Ultra</strong></a> <sub>v1.0.0</sub><br />
+        <sub>Engineering calculator — 64-digit BigNumber precision across scientific, standard, programmer (native BigInt), unit conversion, graphing and matrix modes, with persistent shared history.</sub><br /><br />
+        <sub><strong>React 19 · TypeScript · mathjs · Electron</strong></sub><br />
+        <sub><a href="https://github.com/rushbytelabs/advanced-tauri-react-calculator">Source</a> &nbsp;·&nbsp; <a href="https://github.com/rushbytelabs/advanced-tauri-react-calculator/releases/latest"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp; 107.2 MB</sub>
+      </div>
     </td>
-    <td valign="top"><sub><a href="https://github.com/rushbytelabs/coast-rush/releases/latest"><strong>Download v1.0.0</strong></a><br />111.9 MB · Windows x64<br />Inno Setup installer</sub></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rushbytelabs/anygrab-pro"><img src="assets/projects/anygrab-pro.webp" alt="AnyGrab Pro — Discover screen" width="100%" /></a>
+      <div align="center">
+        <img src="assets/chips/anygrab-pro.svg" alt="Video downloader" height="24" /><br /><br />
+        <a href="https://github.com/rushbytelabs/anygrab-pro"><strong>AnyGrab Pro</strong></a> <sub>v1.0.0</sub><br />
+        <sub>Local-first video downloader — yt-dlp + FFmpeg engine, named sites plus generic page discovery, quality and container choice, 32 fragments, 6 concurrent downloads, browser cookies and post-processing.</sub><br /><br />
+        <sub><strong>React 19 · TypeScript · yt-dlp · FFmpeg</strong></sub><br />
+        <sub><a href="https://github.com/rushbytelabs/anygrab-pro">Source</a> &nbsp;·&nbsp; <a href="https://github.com/rushbytelabs/anygrab-pro/releases/latest"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp; 172.0 MB</sub>
+      </div>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/rushbytelabs/neo-tokyo-2099"><img src="assets/projects/neo-tokyo-2099.jpg" alt="Neo Tokyo 2099 — title screen" width="200" /></a></td>
-    <td valign="top">
-      <a href="https://github.com/rushbytelabs/neo-tokyo-2099"><strong>Neo Tokyo 2099</strong></a> <sub>v1.0.0</sub><br />
-      <sub>Neon cyberpunk city to explore in 3D — six districts, animated traffic, rain and wet-street reflections, weather and time presets, city-map transit, desktop and touch controls; plays offline.</sub><br /><br />
-      <sub><strong>Three.js · React 19 · TypeScript · Electron</strong></sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rushbytelabs/get-away-bhabhi"><img src="assets/projects/get-away-bhabhi.webp" alt="Get Away (Bhabhi) — your turn at the table" width="100%" /></a>
+      <div align="center">
+        <img src="assets/chips/get-away-bhabhi.svg" alt="Card game" height="24" /><br /><br />
+        <a href="https://github.com/rushbytelabs/get-away-bhabhi"><strong>Get Away (Bhabhi)</strong></a> <sub>v1.0.0</sub><br />
+        <sub>Classic Indian shedding card game for 3–8 players — faithful rules (Thoku, Maaf, endgame), card-counting bots, emoji reactions, synthesised audio, stats and a live hint button.</sub><br /><br />
+        <sub><strong>React 19 · TypeScript · Web Audio · Electron</strong></sub><br />
+        <sub><a href="https://github.com/rushbytelabs/get-away-bhabhi">Source</a> &nbsp;·&nbsp; <a href="https://github.com/rushbytelabs/get-away-bhabhi/releases/latest"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp; 106.9 MB</sub>
+      </div>
     </td>
-    <td valign="top"><sub><a href="https://github.com/rushbytelabs/neo-tokyo-2099/releases/latest"><strong>Download v1.0.0</strong></a><br />112.2 MB · Windows x64<br />Installer + SHA-256</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><a href="https://github.com/rushbytelabs/anygrab-pro"><img src="assets/projects/anygrab-pro.png" alt="AnyGrab Pro — Discover screen" width="200" /></a></td>
-    <td valign="top">
-      <a href="https://github.com/rushbytelabs/anygrab-pro"><strong>AnyGrab Pro</strong></a> <sub>v1.0.0</sub><br />
-      <sub>Local-first video downloader — yt-dlp + FFmpeg engine, named sites plus generic page discovery, quality and container choice, 32 fragments, 6 concurrent downloads, browser cookies and post-processing.</sub><br /><br />
-      <sub><strong>React 19 · TypeScript · Tailwind CSS 4 · Electron · yt-dlp · FFmpeg</strong></sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rushbytelabs/aether-launcher"><img src="assets/projects/aether-launcher.webp" alt="Aether Launcher — Home dashboard" width="100%" /></a>
+      <div align="center">
+        <img src="assets/chips/aether-launcher.svg" alt="Game launcher" height="24" /><br /><br />
+        <a href="https://github.com/rushbytelabs/aether-launcher"><strong>Aether Launcher</strong></a> <sub>v1.0.0</sub><br />
+        <sub>Glassmorphism Minecraft launcher — offline accounts, one-click Fabric, Modrinth browser, per-version Java 25 with bundled Temurin JRE 25, ZIP world backups, system optimizer and three themes.</sub><br /><br />
+        <sub><strong>Python · pywebview · JavaScript · Fabric</strong></sub><br />
+        <sub><a href="https://github.com/rushbytelabs/aether-launcher">Source</a> &nbsp;·&nbsp; <a href="https://github.com/rushbytelabs/aether-launcher/releases/latest"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp; 53.5 MB</sub>
+      </div>
     </td>
-    <td valign="top"><sub><a href="https://github.com/rushbytelabs/anygrab-pro/releases/latest"><strong>Download v1.0.0</strong></a><br />172.0 MB · Windows x64<br />Inno Setup installer</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><a href="https://github.com/rushbytelabs/advanced-tauri-react-calculator"><img src="assets/projects/supercalc-ultra.png" alt="SuperCalc Ultra — Scientific mode" width="200" /></a></td>
-    <td valign="top">
-      <a href="https://github.com/rushbytelabs/advanced-tauri-react-calculator"><strong>SuperCalc Ultra</strong></a> <sub>v1.0.0</sub><br />
-      <sub>Engineering calculator — 64-digit BigNumber precision across scientific, standard, programmer (native BigInt), unit conversion, graphing and matrix modes, with persistent shared history.</sub><br /><br />
-      <sub><strong>React 19 · TypeScript · Tailwind CSS 4 · mathjs · Electron · Inno Setup</strong></sub>
-    </td>
-    <td valign="top"><sub><a href="https://github.com/rushbytelabs/advanced-tauri-react-calculator/releases/latest"><strong>Download v1.0.0</strong></a><br />107.2 MB · Windows x64<br />Inno Setup installer</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><a href="https://github.com/rushbytelabs/ridge-rush"><img src="assets/projects/ridge-rush.png" alt="Ridge Rush — gameplay" width="200" /></a></td>
-    <td valign="top">
-      <a href="https://github.com/rushbytelabs/ridge-rush"><strong>Ridge Rush</strong></a> <sub>v1.0.0</sub><br />
-      <sub>Physics-driven hill-climb racer on a native Canvas 2D renderer — procedural mountains, fuel economy, coin pickups, personal bests, synthesised audio, keyboard and touch pedals.</sub><br /><br />
-      <sub><strong>React 19 · TypeScript · Canvas 2D · Web Audio · Electron</strong></sub>
-    </td>
-    <td valign="top"><sub><a href="https://github.com/rushbytelabs/ridge-rush/releases/latest"><strong>Download v1.0.0</strong></a><br />90.1 MB · Windows x64<br />Portable executable</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><a href="https://github.com/rushbytelabs/get-away-bhabhi"><img src="assets/projects/get-away-bhabhi.jpg" alt="Get Away (Bhabhi) — your turn at the table" width="200" /></a></td>
-    <td valign="top">
-      <a href="https://github.com/rushbytelabs/get-away-bhabhi"><strong>Get Away (Bhabhi)</strong></a> <sub>v1.0.0</sub><br />
-      <sub>Classic Indian shedding card game for 3–8 players — faithful rules (Thoku, Maaf, endgame), card-counting bots, emoji reactions, synthesised audio, stats and a live hint button.</sub><br /><br />
-      <sub><strong>React 19 · TypeScript · Tailwind CSS 4 · Web Audio · Electron · Inno Setup</strong></sub>
-    </td>
-    <td valign="top"><sub><a href="https://github.com/rushbytelabs/get-away-bhabhi/releases/latest"><strong>Download v1.0.0</strong></a><br />106.9 MB · Windows x64<br />Inno Setup installer</sub></td>
   </tr>
 </table>
 
 <p>
-  <sub>Every product is MIT-licensed and documented in its own repository with feature docs, screenshots, tech stack, build-from-source steps and changelog. New releases are published through GitHub Releases.</sub>
+  <sub>All 8 products are MIT-licensed and documented in their own repositories with feature docs, screenshots, tech stack, build-from-source steps and changelog. New releases are published through GitHub Releases.</sub>
 </p>
 
 ---
@@ -162,6 +175,7 @@ Every product is a finished, versioned release — open source, documented with 
     </td>
   </tr>
 </table>
+
 ---
 
 ## Engineering
@@ -212,15 +226,20 @@ Every product is a finished, versioned release — open source, documented with 
 
 ### Stack
 
-| Layer | Technology |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Python, HTML, CSS |
-| Interface | React 19, Tailwind CSS 4, Framer Motion, Lucide |
-| Build & tooling | Vite 7, electron-builder, Inno Setup 6 |
-| Desktop shell | Electron (7 apps) · Python + pywebview (Aether Launcher) |
-| Graphics & audio | Three.js, Canvas 2D, Web Audio API, CSS |
-| Mathematics & data | mathjs BigNumber, native BigInt, local storage |
-| Delivery | GitHub Actions, GitHub Releases, MIT License |
+<table>
+  <tr>
+    <th align="left" width="26%">Layer</th>
+    <th align="left">Technology</th>
+  </tr>
+  <tr><td><strong>Languages</strong></td><td>TypeScript, JavaScript, Python, HTML, CSS</td></tr>
+  <tr><td><strong>Interface</strong></td><td>React 19, Tailwind CSS 4, Framer Motion, Lucide</td></tr>
+  <tr><td><strong>Build &amp; tooling</strong></td><td>Vite 7, electron-builder, Inno Setup 6</td></tr>
+  <tr><td><strong>Desktop shell</strong></td><td>Electron (7 apps) · Python + pywebview (Aether Launcher)</td></tr>
+  <tr><td><strong>Graphics &amp; audio</strong></td><td>Three.js, Canvas 2D, Web Audio API, CSS</td></tr>
+  <tr><td><strong>Mathematics &amp; data</strong></td><td>mathjs BigNumber, native BigInt, local storage</td></tr>
+  <tr><td><strong>Delivery</strong></td><td>GitHub Actions, GitHub Releases, MIT License</td></tr>
+</table>
+
 ---
 
 ## Open source
@@ -229,9 +248,9 @@ Every repository is MIT-licensed and documented. Five products ship the full com
 
 <table>
   <tr>
-    <th align="left">Repository</th>
-    <th align="left">Documentation</th>
-    <th align="left">Automated checks</th>
+    <th align="left" width="22%">Repository</th>
+    <th align="left" width="46%">Documentation</th>
+    <th align="left" width="32%">Automated checks</th>
   </tr>
   <tr>
     <td><a href="https://github.com/rushbytelabs/block-clicker"><strong>Block Clicker</strong></a></td>
@@ -288,16 +307,23 @@ Every repository is MIT-licensed and documented. Five products ship the full com
 
 ### Release history
 
-| Product | Version | Published | Windows build | Size |
-| --- | --- | --- | --- | --- |
-| [Block Clicker](https://github.com/rushbytelabs/block-clicker/releases/latest) | v1.0.0 | 2026-12-22 | Inno Setup installer | 78.0 MB |
-| [Aether Launcher](https://github.com/rushbytelabs/aether-launcher/releases/latest) | v1.0.0 | 2026-12-21 | Inno Setup installer | 53.5 MB |
-| [Neo Tokyo 2099](https://github.com/rushbytelabs/neo-tokyo-2099/releases/latest) | v1.0.0 | 2026-12-21 | Inno Setup installer + SHA-256 | 112.2 MB |
-| [SuperCalc Ultra](https://github.com/rushbytelabs/advanced-tauri-react-calculator/releases/latest) | v1.0.0 | 2026-12-20 | Inno Setup installer | 107.2 MB |
-| [Ridge Rush](https://github.com/rushbytelabs/ridge-rush/releases/latest) | v1.0.0 | 2026-12-20 | Portable executable | 90.1 MB |
-| [Get Away (Bhabhi)](https://github.com/rushbytelabs/get-away-bhabhi/releases/latest) | v1.0.0 | 2026-12-19 | Inno Setup installer | 106.9 MB |
-| [Coast Rush](https://github.com/rushbytelabs/coast-rush/releases/latest) | v1.0.0 | 2026-12-19 | Inno Setup installer | 111.9 MB |
-| [AnyGrab Pro](https://github.com/rushbytelabs/anygrab-pro/releases/latest) | v1.0.0 | 2026-12-18 | Inno Setup installer | 172.0 MB |
+<table>
+  <tr>
+    <th align="left" width="30%">Product</th>
+    <th align="left" width="12%">Version</th>
+    <th align="left" width="17%">Published</th>
+    <th align="left" width="25%">Windows build</th>
+    <th align="left" width="16%">Size</th>
+  </tr>
+  <tr><td><a href="https://github.com/rushbytelabs/block-clicker/releases/latest">Block Clicker</a></td><td>v1.0.0</td><td>2026-12-22</td><td>Inno Setup installer</td><td>78.0 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/aether-launcher/releases/latest">Aether Launcher</a></td><td>v1.0.0</td><td>2026-12-21</td><td>Inno Setup installer</td><td>53.5 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/neo-tokyo-2099/releases/latest">Neo Tokyo 2099</a></td><td>v1.0.0</td><td>2026-12-21</td><td>Inno Setup installer + SHA-256</td><td>112.2 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/advanced-tauri-react-calculator/releases/latest">SuperCalc Ultra</a></td><td>v1.0.0</td><td>2026-12-20</td><td>Inno Setup installer</td><td>107.2 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/ridge-rush/releases/latest">Ridge Rush</a></td><td>v1.0.0</td><td>2026-12-20</td><td>Portable executable</td><td>90.1 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/get-away-bhabhi/releases/latest">Get Away (Bhabhi)</a></td><td>v1.0.0</td><td>2026-12-19</td><td>Inno Setup installer</td><td>106.9 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/coast-rush/releases/latest">Coast Rush</a></td><td>v1.0.0</td><td>2026-12-19</td><td>Inno Setup installer</td><td>111.9 MB</td></tr>
+  <tr><td><a href="https://github.com/rushbytelabs/anygrab-pro/releases/latest">AnyGrab Pro</a></td><td>v1.0.0</td><td>2026-12-18</td><td>Inno Setup installer</td><td>172.0 MB</td></tr>
+</table>
 
 <p>
   <sub>8 Windows builds · 9 Release assets · live download totals on the studio snapshot card below · 100% MIT-licensed source.</sub>
@@ -319,12 +345,21 @@ Every repository is MIT-licensed and documented. Five products ship the full com
 
 ## Contact
 
-<p>
-  <a href="https://www.youtube.com/@RushByteLabs"><img alt="YouTube — @RushByteLabs" src="https://img.shields.io/badge/YouTube-@RushByteLabs-FF0033?style=flat-square&logo=youtube&logoColor=white" /></a>
-  <a href="https://github.com/rushbytelabs"><img alt="GitHub — rushbytelabs" src="https://img.shields.io/badge/GitHub-rushbytelabs-181717?style=flat-square&logo=github&logoColor=white" /></a>
-</p>
+<div align="center">
 
-<p>
-  <sub>Collaboration, freelance builds and bug reports: open an issue on the relevant repository. All products are MIT-licensed — fork, study or contribute.</sub>
-</p>
-</table>
+  <p>
+    <a href="https://www.youtube.com/@RushByteLabs"><img alt="YouTube — @RushByteLabs" src="https://img.shields.io/badge/YouTube-@RushByteLabs-FF0033?style=flat-square&logo=youtube&logoColor=white" /></a>
+    <a href="https://github.com/rushbytelabs"><img alt="GitHub — rushbytelabs" src="https://img.shields.io/badge/GitHub-rushbytelabs-181717?style=flat-square&logo=github&logoColor=white" /></a>
+    <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square" />
+  </p>
+
+  <p>
+    <sub>Collaboration, freelance builds and bug reports: open an issue on the relevant repository.<br />
+    All products are MIT-licensed — fork, study or contribute.</sub>
+  </p>
+
+  <p>
+    <sub><strong>RushByte Labs</strong> &nbsp;·&nbsp; Design · Engineer · Release &nbsp;·&nbsp; <a href="https://github.com/rushbytelabs">Back to top ↑</a></sub>
+  </p>
+
+</div>
