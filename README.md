@@ -30,7 +30,7 @@
   </p>
 </div>
 
-<p align="center"><sub><strong>CHANNEL INTRO</strong> &nbsp;·&nbsp; 22.5 s &nbsp;·&nbsp; 8 open-source products &nbsp;·&nbsp; 1080p60</sub></p>
+<p align="center"><sub><strong>CHANNEL INTRO</strong> &nbsp;·&nbsp; 22.5 s &nbsp;·&nbsp; 8 open-source products &nbsp;·&nbsp; 60 fps</sub></p>
 
 https://github.com/user-attachments/assets/38ac077f-b531-4907-ad0b-852b86715c4a
 
