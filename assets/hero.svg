@@ -6,7 +6,7 @@
   <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#38BDF8" stop-opacity="0.42"/><stop offset="0.55" stop-color="#2563EB" stop-opacity="0.18"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0.0"/></radialGradient>
   <linearGradient id="titleGrad" x1="330" y1="0" x2="1010" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.52" stop-color="#DCEFFF"/><stop offset="1" stop-color="#93C5FD"/></linearGradient>
   <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
-  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#BAE6FD" stop-opacity="0.11"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#BAE6FD" stop-opacity="0.09"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
   <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
   <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
     <path d="M32 0H0V32" fill="none" stroke="#94A3B8" stroke-opacity="0.055" stroke-width="1"/>
@@ -14,15 +14,15 @@
   <clipPath id="frame"><rect x="1" y="1" width="1278" height="398" rx="23"/></clipPath>
 </defs>
 <style>
-  .orb1 { animation: rbl-spin 24s linear infinite; transform-origin: 1168px 12px; }
-  .orb2 { animation: rbl-spin-rev 38s linear infinite; transform-origin: 1168px 12px; }
-  .orb3 { animation: rbl-spin 58s linear infinite; transform-origin: 1168px 12px; }
-  .sheen { animation: rbl-sweep 10s ease-in-out infinite; }
-  .halo { animation: rbl-breathe 7s ease-in-out infinite; transform-origin: 176px 200px; }
+  .orb1 { animation: rbl-spin 56s linear infinite; transform-origin: 1168px 12px; }
+  .orb2 { animation: rbl-spin-rev 84s linear infinite; transform-origin: 1168px 12px; }
+  .orb3 { animation: rbl-spin 120s linear infinite; transform-origin: 1168px 12px; }
+  .sheen { animation: rbl-sweep 14s ease-in-out infinite; }
+  .halo { animation: rbl-breathe 9s ease-in-out infinite; transform-origin: 176px 200px; }
   @keyframes rbl-spin { to { transform: rotate(360deg); } }
   @keyframes rbl-spin-rev { to { transform: rotate(-360deg); } }
-  @keyframes rbl-sweep { 0% { transform: translateX(-520px); } 60%, 100% { transform: translateX(1600px); } }
-  @keyframes rbl-breathe { 0%, 100% { opacity: .8; transform: scale(1); } 50% { opacity: 1; transform: scale(1.05); } }
+  @keyframes rbl-sweep { 0% { transform: translateX(-520px); } 58%, 100% { transform: translateX(1600px); } }
+  @keyframes rbl-breathe { 0%, 100% { opacity: .8; transform: scale(1); } 50% { opacity: 1; transform: scale(1.035); } }
   @media (prefers-reduced-motion: reduce) { .orb1, .orb2, .orb3, .sheen, .halo { animation: none; } }
 </style>
 <rect x="1" y="1" width="1278" height="398" rx="24" fill="url(#bg)"/>
